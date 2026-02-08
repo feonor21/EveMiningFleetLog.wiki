@@ -1,24 +1,26 @@
 # EveMiningFleetLog — Wiki
 
-## Présentation
+## Overview
 
-Cette page regroupe des ressources vidéo expliquant l’utilisation et le fonctionnement d’EveMiningFleetLog.  
-Deux perspectives complémentaires : l’implémentation initiale et un retour utilisateur plus récent.
+This page gathers video resources explaining the usage and operation of EveMiningFleetLog.  
+Two complementary perspectives: the initial implementation and a more recent user feedback.
 
 ---
 
-## Vidéo originale (créateur du projet)
+## User video (recent version)
 
-Première démonstration du concept, de l’architecture et des objectifs initiaux.
+Presentation by a site user, showcasing real-world usage and later evolutions.  
+Thanks to @TheBraveDojo
+
+▶ https://www.youtube.com/watch?v=dLxQvwgRORw
+
+---
+
+## Original video (project creator)
+
+First demonstration of the concept, architecture, and initial objectives.
 
 ▶ https://www.youtube.com/watch?app=desktop&v=Hun_Zm2EbC4
 
 ---
 
-## Vidéo utilisateur (version récente)
-
-Présentation par un utilisateur du site, avec un usage réel et des évolutions postérieures.
-
-▶ https://www.youtube.com/watch?v=dLxQvwgRORw
-
----
